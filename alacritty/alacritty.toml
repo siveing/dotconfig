@@ -1,0 +1,54 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/one_dark.toml"
+]
+
+[env]
+# Ensures compatibility with Vim/Neovim themes and formatting
+TERM = "xterm-256color"
+
+[window]
+padding.x = 10
+padding.y = 10
+decorations = "Buttonless"
+option_as_alt = "Both"
+
+[font]
+# Adjust size to your preference
+size = 14.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+
+[keyboard]
+bindings = [
+  # opt + right and left jump between words
+  { key = "Right", mods = "Alt", chars = "\u001BF" },
+  { key = "Left", mods = "Alt", chars = "\u001BB" },
+  { key = "Slash", mods = "Control", chars = "\u001f" },
+]
+
+[selection]
+save_to_clipboard = true
+
+[cursor]
+style = "Beam"
+unfocused_hollow = false
+thickness = 0.2
+
+[mouse]
+hide_when_typing = true
+
+[scrolling]
+history = 10000
+
+[hints]
+[[hints.enabled]]
+# default
+regex = "(ipfs:|ipns:|magnet:|mailto:|gemini://|gopher://|https://|http://|news:|file:|git://|ssh:|ftp://)[^\u0000-\u001F\u007F-\u009F<>\"\\s{-}\\^⟨⟩`\\\\]+"
+command = "open"
+mouse = { enabled = true, mods = "Shift" }
+
+[colors.hints]

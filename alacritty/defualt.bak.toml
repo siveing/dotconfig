@@ -1,0 +1,29 @@
+[env]
+# Ensures compatibility with Vim/Neovim themes and formatting
+TERM = "xterm-256color"
+
+[window]
+# Adds breathing room around the edges of the terminal
+padding = { x = 10, y = 10 }
+
+# "buttonless" hides the title bar but keeps the macOS traffic lights. 
+# You can also use "transparent" or "full"
+decorations = "buttonless" 
+opacity = 0.95
+# Makes the window slightly transparent (requires a compositor, native on macOS)
+blur = true 
+
+
+[font]
+# Adjust size to your preference
+size = 14.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#d4d4d4"
+
+# You can add specific color palettes (like Dracula, Nord, or TokyoNight) down here
